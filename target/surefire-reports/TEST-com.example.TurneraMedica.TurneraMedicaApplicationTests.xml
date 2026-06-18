@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.example.TurneraMedica.TurneraMedicaApplicationTests" time="3.182" tests="1" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/home/nahuel/Downloads/Turnera-medica-main/target/test-classes:/home/nahuel/Downloads/Turnera-medica-main/target/classes:/home/nahuel/.m2/repository/org/springframework/boot/spring-boot-starter-data-jpa/3.5.9/spring-boot-starter-data-jpa-3.5.9.jar:/home/nahuel/.m2/repository/org/springframework/boot/spring-boot-starter/3.5.9/spring-boot-starter-3.5.9.jar:/home/nahuel/.m2/repository/org/springframework/boot/spring-boot/3.5.9/spring-boot-3.5.9.jar:/home/nahuel/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/3.5.9/spring-boot-autoconfigure-3.5.9.jar:/home/nahuel/.m2/repository/org/springframework/boot/spring-boot-starter-logging/3.5.9/spring-boot-starter-logging-3.5.9.jar:/home/nahuel/.m2/repository/ch/qos/logback/logback-classic/1.5.22/logback-classic-1.5.22.jar:/home/nahuel/.m2/repository/ch/qos/logback/logback-core/1.5.22/logback-core-1.5.22.jar:/home/nahuel/.m2/repository/org/apache/logging/log4j/log4j-to-slf4j/2.24.3/log4j-to-slf4j-2.24.3.jar:/home/nahuel/.m2/repository/org/apache/logging/log4j/log4j-api/2.24.3/log4j-api-2.24.3.jar:/home/nahuel/.m2/repository/org/slf4j/jul-to-slf4j/2.0.17/jul-to-slf4j-2.0.17.jar:/home/nahuel/.m2/repository/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar:/home/nahuel/.m2/repository/org/yaml/snakeyaml/2.4/snakeyaml-2.4.jar:/home/nahuel/.m2/repository/org/springframework/boot/spring-boot-starter-jdbc/3.5.9/spring-boot-starter-jdbc-3.5.9.jar:/home/nahuel/.m2/repository/com/zaxxer/HikariCP/6.3.3/HikariCP-6.3.3.jar:/home/nahuel/.m2/repository/org/springframework/spring-jdbc/6.2.15/spring-jdbc-6.2.15.jar:/home/nahuel/.m2/repository/org/hibernate/orm/hibernate-core/6.6.39.Final/hibernate-core-6.6.39.Final.jar:/home/nahuel/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.jar:/home/nahuel/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar:/home/nahuel/.m2/repository/org/jboss/logging/jboss-logging/3.6.1.Final/jboss-logging-3.6.1.Final.jar:/home/nahuel/.m2/repository/org/hibernate/common/hibernate-commons-annotations/7.0.3.Final/hibernate-commons-annotations-7.0.3.Final.jar:/home/nahuel/.m2/repository/io/smallrye/jandex/3.2.0/jandex-3.2.0.jar:/home/nahuel/.m2/repository/com/fasterxml/classmate/1.7.1/classmate-1.7.1.jar:/home/nahuel/.m2/repository/net/bytebuddy/byte-buddy/1.17.8/byte-buddy-1.17.8.jar:/home/nahuel/.m2/repository/org/glassfish/jaxb/jaxb-runtime/4.0.6/jaxb-runtime-4.0.6.jar:/home/nahuel/.m2/repository/org/glassfish/jaxb/jaxb-core/4.0.6/jaxb-core-4.0.6.jar:/home/nahuel/.m2/repository/org/eclipse/angus/angus-activation/2.0.3/angus-activation-2.0.3.jar:/home/nahuel/.m2/repository/org/glassfish/jaxb/txw2/4.0.6/txw2-4.0.6.jar:/home/nahuel/.m2/repository/com/sun/istack/istack-commons-runtime/4.1.2/istack-commons-runtime-4.1.2.jar:/home/nahuel/.m2/repository/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar:/home/nahuel/.m2/repository/org/antlr/antlr4-runtime/4.13.0/antlr4-runtime-4.13.0.jar:/home/nahuel/.m2/repository/org/springframework/data/spring-data-jpa/3.5.7/spring-data-jpa-3.5.7.jar:/home/nahuel/.m2/repository/org/springframework/data/spring-data-commons/3.5.7/spring-data-commons-3.5.7.jar:/home/nahuel/.m2/repository/org/springframework/spring-orm/6.2.15/spring-orm-6.2.15.jar:/home/nahuel/.m2/repository/org/springframework/spring-context/6.2.15/spring-context-6.2.15.jar:/home/nahuel/.m2/repository/org/springframework/spring-aop/6.2.15/spring-aop-6.2.15.jar:/home/nahuel/.m2/repository/org/springframework/spring-tx/6.2.15/spring-tx-6.2.15.jar:/home/nahuel/.m2/repository/org/springframework/spring-beans/6.2.15/spring-beans-6.2.15.jar:/home/nahuel/.m2/repository/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar:/home/nahuel/.m2/repository/org/springframework/spring-aspects/6.2.15/spring-aspects-6.2.15.jar:/home/nahuel/.m2/repository/org/aspectj/aspectjweaver/1.9.25.1/aspectjweaver-1.9.25.1.jar:/home/nahuel/.m2/repository/org/springframework/boot/spring-boot-starter-web/3.5.9/spring-boot-starter-web-3.5.9.jar:/home/nahuel/.m2/repository/org/springframework/boot/spring-boot-starter-json/3.5.9/spring-boot-starter-json-3.5.9.jar:/home/nahuel/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.19.4/jackson-databind-2.19.4.jar:/home/nahuel/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.19.4/jackson-annotations-2.19.4.jar:/home/nahuel/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.19.4/jackson-core-2.19.4.jar:/home/nahuel/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.19.4/jackson-datatype-jdk8-2.19.4.jar:/home/nahuel/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.19.4/jackson-datatype-jsr310-2.19.4.jar:/home/nahuel/.m2/repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.19.4/jackson-module-parameter-names-2.19.4.jar:/home/nahuel/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/3.5.9/spring-boot-starter-tomcat-3.5.9.jar:/home/nahuel/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.50/tomcat-embed-core-10.1.50.jar:/home/nahuel/.m2/repository/org/apache/tomcat/embed/tomcat-embed-el/10.1.50/tomcat-embed-el-10.1.50.jar:/home/nahuel/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.50/tomcat-embed-websocket-10.1.50.jar:/home/nahuel/.m2/repository/org/springframework/spring-web/6.2.15/spring-web-6.2.15.jar:/home/nahuel/.m2/repository/io/micrometer/micrometer-observation/1.15.7/micrometer-observation-1.15.7.jar:/home/nahuel/.m2/repository/io/micrometer/micrometer-commons/1.15.7/micrometer-commons-1.15.7.jar:/home/nahuel/.m2/repository/org/springframework/spring-webmvc/6.2.15/spring-webmvc-6.2.15.jar:/home/nahuel/.m2/repository/org/springframework/spring-expression/6.2.15/spring-expression-6.2.15.jar:/home/nahuel/.m2/repository/com/mysql/mysql-connector-j/9.5.0/mysql-connector-j-9.5.0.jar:/home/nahuel/.m2/repository/com/h2database/h2/2.3.232/h2-2.3.232.jar:/home/nahuel/.m2/repository/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar:/home/nahuel/.m2/repository/org/springframework/boot/spring-boot-starter-test/3.5.9/spring-boot-starter-test-3.5.9.jar:/home/nahuel/.m2/repository/org/springframework/boot/spring-boot-test/3.5.9/spring-boot-test-3.5.9.jar:/home/nahuel/.m2/repository/org/springframework/boot/spring-boot-test-autoconfigure/3.5.9/spring-boot-test-autoconfigure-3.5.9.jar:/home/nahuel/.m2/repository/com/jayway/jsonpath/json-path/2.9.0/json-path-2.9.0.jar:/home/nahuel/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.4/jakarta.xml.bind-api-4.0.4.jar:/home/nahuel/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.4/jakarta.activation-api-2.1.4.jar:/home/nahuel/.m2/repository/net/minidev/json-smart/2.5.2/json-smart-2.5.2.jar:/home/nahuel/.m2/repository/net/minidev/accessors-smart/2.5.2/accessors-smart-2.5.2.jar:/home/nahuel/.m2/repository/org/ow2/asm/asm/9.7.1/asm-9.7.1.jar:/home/nahuel/.m2/repository/org/assertj/assertj-core/3.27.6/assertj-core-3.27.6.jar:/home/nahuel/.m2/repository/org/awaitility/awaitility/4.2.2/awaitility-4.2.2.jar:/home/nahuel/.m2/repository/org/hamcrest/hamcrest/3.0/hamcrest-3.0.jar:/home/nahuel/.m2/repository/org/junit/jupiter/junit-jupiter/5.12.2/junit-jupiter-5.12.2.jar:/home/nahuel/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.12.2/junit-jupiter-api-5.12.2.jar:/home/nahuel/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/nahuel/.m2/repository/org/junit/platform/junit-platform-commons/1.12.2/junit-platform-commons-1.12.2.jar:/home/nahuel/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/nahuel/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.12.2/junit-jupiter-params-5.12.2.jar:/home/nahuel/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.12.2/junit-jupiter-engine-5.12.2.jar:/home/nahuel/.m2/repository/org/junit/platform/junit-platform-engine/1.12.2/junit-platform-engine-1.12.2.jar:/home/nahuel/.m2/repository/org/mockito/mockito-core/5.17.0/mockito-core-5.17.0.jar:/home/nahuel/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.8/byte-buddy-agent-1.17.8.jar:/home/nahuel/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/home/nahuel/.m2/repository/org/mockito/mockito-junit-jupiter/5.17.0/mockito-junit-jupiter-5.17.0.jar:/home/nahuel/.m2/repository/org/skyscreamer/jsonassert/1.5.3/jsonassert-1.5.3.jar:/home/nahuel/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar:/home/nahuel/.m2/repository/org/springframework/spring-core/6.2.15/spring-core-6.2.15.jar:/home/nahuel/.m2/repository/org/springframework/spring-jcl/6.2.15/spring-jcl-6.2.15.jar:/home/nahuel/.m2/repository/org/springframework/spring-test/6.2.15/spring-test-6.2.15.jar:/home/nahuel/.m2/repository/org/xmlunit/xmlunit-core/2.10.4/xmlunit-core-2.10.4.jar:"/>
+    <property name="java.vm.vendor" value="Microsoft"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://www.microsoft.com"/>
+    <property name="user.timezone" value="America/Argentina/Buenos_Aires"/>
+    <property name="org.jboss.logging.provider" value="slf4j"/>
+    <property name="os.name" value="Linux"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="APPLICATION_NAME" value="TurneraMedica"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="/home/nahuel/.jdks/ms-21.0.11/lib"/>
+    <property name="sun.java.command" value="/home/nahuel/Downloads/Turnera-medica-main/target/surefire/surefirebooter-20260617211543668_3.jar /home/nahuel/Downloads/Turnera-medica-main/target/surefire 2026-06-17T21-15-43_206-jvmRun1 surefire-20260617211543668_1tmp surefire_0-20260617211543668_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/home/nahuel/Downloads/Turnera-medica-main/target/test-classes:/home/nahuel/Downloads/Turnera-medica-main/target/classes:/home/nahuel/.m2/repository/org/springframework/boot/spring-boot-starter-data-jpa/3.5.9/spring-boot-starter-data-jpa-3.5.9.jar:/home/nahuel/.m2/repository/org/springframework/boot/spring-boot-starter/3.5.9/spring-boot-starter-3.5.9.jar:/home/nahuel/.m2/repository/org/springframework/boot/spring-boot/3.5.9/spring-boot-3.5.9.jar:/home/nahuel/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/3.5.9/spring-boot-autoconfigure-3.5.9.jar:/home/nahuel/.m2/repository/org/springframework/boot/spring-boot-starter-logging/3.5.9/spring-boot-starter-logging-3.5.9.jar:/home/nahuel/.m2/repository/ch/qos/logback/logback-classic/1.5.22/logback-classic-1.5.22.jar:/home/nahuel/.m2/repository/ch/qos/logback/logback-core/1.5.22/logback-core-1.5.22.jar:/home/nahuel/.m2/repository/org/apache/logging/log4j/log4j-to-slf4j/2.24.3/log4j-to-slf4j-2.24.3.jar:/home/nahuel/.m2/repository/org/apache/logging/log4j/log4j-api/2.24.3/log4j-api-2.24.3.jar:/home/nahuel/.m2/repository/org/slf4j/jul-to-slf4j/2.0.17/jul-to-slf4j-2.0.17.jar:/home/nahuel/.m2/repository/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar:/home/nahuel/.m2/repository/org/yaml/snakeyaml/2.4/snakeyaml-2.4.jar:/home/nahuel/.m2/repository/org/springframework/boot/spring-boot-starter-jdbc/3.5.9/spring-boot-starter-jdbc-3.5.9.jar:/home/nahuel/.m2/repository/com/zaxxer/HikariCP/6.3.3/HikariCP-6.3.3.jar:/home/nahuel/.m2/repository/org/springframework/spring-jdbc/6.2.15/spring-jdbc-6.2.15.jar:/home/nahuel/.m2/repository/org/hibernate/orm/hibernate-core/6.6.39.Final/hibernate-core-6.6.39.Final.jar:/home/nahuel/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.jar:/home/nahuel/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar:/home/nahuel/.m2/repository/org/jboss/logging/jboss-logging/3.6.1.Final/jboss-logging-3.6.1.Final.jar:/home/nahuel/.m2/repository/org/hibernate/common/hibernate-commons-annotations/7.0.3.Final/hibernate-commons-annotations-7.0.3.Final.jar:/home/nahuel/.m2/repository/io/smallrye/jandex/3.2.0/jandex-3.2.0.jar:/home/nahuel/.m2/repository/com/fasterxml/classmate/1.7.1/classmate-1.7.1.jar:/home/nahuel/.m2/repository/net/bytebuddy/byte-buddy/1.17.8/byte-buddy-1.17.8.jar:/home/nahuel/.m2/repository/org/glassfish/jaxb/jaxb-runtime/4.0.6/jaxb-runtime-4.0.6.jar:/home/nahuel/.m2/repository/org/glassfish/jaxb/jaxb-core/4.0.6/jaxb-core-4.0.6.jar:/home/nahuel/.m2/repository/org/eclipse/angus/angus-activation/2.0.3/angus-activation-2.0.3.jar:/home/nahuel/.m2/repository/org/glassfish/jaxb/txw2/4.0.6/txw2-4.0.6.jar:/home/nahuel/.m2/repository/com/sun/istack/istack-commons-runtime/4.1.2/istack-commons-runtime-4.1.2.jar:/home/nahuel/.m2/repository/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar:/home/nahuel/.m2/repository/org/antlr/antlr4-runtime/4.13.0/antlr4-runtime-4.13.0.jar:/home/nahuel/.m2/repository/org/springframework/data/spring-data-jpa/3.5.7/spring-data-jpa-3.5.7.jar:/home/nahuel/.m2/repository/org/springframework/data/spring-data-commons/3.5.7/spring-data-commons-3.5.7.jar:/home/nahuel/.m2/repository/org/springframework/spring-orm/6.2.15/spring-orm-6.2.15.jar:/home/nahuel/.m2/repository/org/springframework/spring-context/6.2.15/spring-context-6.2.15.jar:/home/nahuel/.m2/repository/org/springframework/spring-aop/6.2.15/spring-aop-6.2.15.jar:/home/nahuel/.m2/repository/org/springframework/spring-tx/6.2.15/spring-tx-6.2.15.jar:/home/nahuel/.m2/repository/org/springframework/spring-beans/6.2.15/spring-beans-6.2.15.jar:/home/nahuel/.m2/repository/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar:/home/nahuel/.m2/repository/org/springframework/spring-aspects/6.2.15/spring-aspects-6.2.15.jar:/home/nahuel/.m2/repository/org/aspectj/aspectjweaver/1.9.25.1/aspectjweaver-1.9.25.1.jar:/home/nahuel/.m2/repository/org/springframework/boot/spring-boot-starter-web/3.5.9/spring-boot-starter-web-3.5.9.jar:/home/nahuel/.m2/repository/org/springframework/boot/spring-boot-starter-json/3.5.9/spring-boot-starter-json-3.5.9.jar:/home/nahuel/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.19.4/jackson-databind-2.19.4.jar:/home/nahuel/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.19.4/jackson-annotations-2.19.4.jar:/home/nahuel/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.19.4/jackson-core-2.19.4.jar:/home/nahuel/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.19.4/jackson-datatype-jdk8-2.19.4.jar:/home/nahuel/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.19.4/jackson-datatype-jsr310-2.19.4.jar:/home/nahuel/.m2/repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.19.4/jackson-module-parameter-names-2.19.4.jar:/home/nahuel/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/3.5.9/spring-boot-starter-tomcat-3.5.9.jar:/home/nahuel/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.50/tomcat-embed-core-10.1.50.jar:/home/nahuel/.m2/repository/org/apache/tomcat/embed/tomcat-embed-el/10.1.50/tomcat-embed-el-10.1.50.jar:/home/nahuel/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.50/tomcat-embed-websocket-10.1.50.jar:/home/nahuel/.m2/repository/org/springframework/spring-web/6.2.15/spring-web-6.2.15.jar:/home/nahuel/.m2/repository/io/micrometer/micrometer-observation/1.15.7/micrometer-observation-1.15.7.jar:/home/nahuel/.m2/repository/io/micrometer/micrometer-commons/1.15.7/micrometer-commons-1.15.7.jar:/home/nahuel/.m2/repository/org/springframework/spring-webmvc/6.2.15/spring-webmvc-6.2.15.jar:/home/nahuel/.m2/repository/org/springframework/spring-expression/6.2.15/spring-expression-6.2.15.jar:/home/nahuel/.m2/repository/com/mysql/mysql-connector-j/9.5.0/mysql-connector-j-9.5.0.jar:/home/nahuel/.m2/repository/com/h2database/h2/2.3.232/h2-2.3.232.jar:/home/nahuel/.m2/repository/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar:/home/nahuel/.m2/repository/org/springframework/boot/spring-boot-starter-test/3.5.9/spring-boot-starter-test-3.5.9.jar:/home/nahuel/.m2/repository/org/springframework/boot/spring-boot-test/3.5.9/spring-boot-test-3.5.9.jar:/home/nahuel/.m2/repository/org/springframework/boot/spring-boot-test-autoconfigure/3.5.9/spring-boot-test-autoconfigure-3.5.9.jar:/home/nahuel/.m2/repository/com/jayway/jsonpath/json-path/2.9.0/json-path-2.9.0.jar:/home/nahuel/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.4/jakarta.xml.bind-api-4.0.4.jar:/home/nahuel/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.4/jakarta.activation-api-2.1.4.jar:/home/nahuel/.m2/repository/net/minidev/json-smart/2.5.2/json-smart-2.5.2.jar:/home/nahuel/.m2/repository/net/minidev/accessors-smart/2.5.2/accessors-smart-2.5.2.jar:/home/nahuel/.m2/repository/org/ow2/asm/asm/9.7.1/asm-9.7.1.jar:/home/nahuel/.m2/repository/org/assertj/assertj-core/3.27.6/assertj-core-3.27.6.jar:/home/nahuel/.m2/repository/org/awaitility/awaitility/4.2.2/awaitility-4.2.2.jar:/home/nahuel/.m2/repository/org/hamcrest/hamcrest/3.0/hamcrest-3.0.jar:/home/nahuel/.m2/repository/org/junit/jupiter/junit-jupiter/5.12.2/junit-jupiter-5.12.2.jar:/home/nahuel/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.12.2/junit-jupiter-api-5.12.2.jar:/home/nahuel/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/nahuel/.m2/repository/org/junit/platform/junit-platform-commons/1.12.2/junit-platform-commons-1.12.2.jar:/home/nahuel/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/nahuel/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.12.2/junit-jupiter-params-5.12.2.jar:/home/nahuel/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.12.2/junit-jupiter-engine-5.12.2.jar:/home/nahuel/.m2/repository/org/junit/platform/junit-platform-engine/1.12.2/junit-platform-engine-1.12.2.jar:/home/nahuel/.m2/repository/org/mockito/mockito-core/5.17.0/mockito-core-5.17.0.jar:/home/nahuel/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.8/byte-buddy-agent-1.17.8.jar:/home/nahuel/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/home/nahuel/.m2/repository/org/mockito/mockito-junit-jupiter/5.17.0/mockito-junit-jupiter-5.17.0.jar:/home/nahuel/.m2/repository/org/skyscreamer/jsonassert/1.5.3/jsonassert-1.5.3.jar:/home/nahuel/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar:/home/nahuel/.m2/repository/org/springframework/spring-core/6.2.15/spring-core-6.2.15.jar:/home/nahuel/.m2/repository/org/springframework/spring-jcl/6.2.15/spring-jcl-6.2.15.jar:/home/nahuel/.m2/repository/org/springframework/spring-test/6.2.15/spring-test-6.2.15.jar:/home/nahuel/.m2/repository/org/xmlunit/xmlunit-core/2.10.4/xmlunit-core-2.10.4.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/home/nahuel"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-04-21"/>
+    <property name="java.home" value="/home/nahuel/.jdks/ms-21.0.11"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/home/nahuel/Downloads/Turnera-medica-main"/>
+    <property name="style.color" value="always"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="FILE_LOG_CHARSET" value="UTF-8"/>
+    <property name="java.awt.headless" value="true"/>
+    <property name="surefire.real.class.path" value="/home/nahuel/Downloads/Turnera-medica-main/target/surefire/surefirebooter-20260617211543668_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.11+10-LTS"/>
+    <property name="user.name" value="nahuel"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="7.0.9-arch2-1"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Microsoft-13877187"/>
+    <property name="maven.ext.class.path" value="/usr/share/idea/plugins/maven/lib/intellij.maven.rt/maven-event-listener.jar"/>
+    <property name="localRepository" value="/home/nahuel/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/microsoft/openjdk/issues"/>
+    <property name="java.io.tmpdir" value="/tmp"/>
+    <property name="idea.version" value="2026.1.2"/>
+    <property name="com.zaxxer.hikari.pool_number" value="1"/>
+    <property name="java.version" value="21.0.11"/>
+    <property name="user.dir" value="/home/nahuel/Downloads/Turnera-medica-main"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="jansi.passthrough" value="true"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="PID" value="10745"/>
+    <property name="CONSOLE_LOG_CHARSET" value="UTF-8"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib"/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Microsoft"/>
+    <property name="java.vm.version" value="21.0.11+10-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="maven.repo.local" value="/home/nahuel/.m2/repository"/>
+    <property name="java.class.version" value="65.0"/>
+    <property name="LOGGED_APPLICATION_NAME" value="[TurneraMedica] "/>
+  </properties>
+  <testcase name="contextLoads" classname="com.example.TurneraMedica.TurneraMedicaApplicationTests" time="0.263">
+    <system-out><![CDATA[21:15:44.137 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.TurneraMedica.TurneraMedicaApplicationTests]: TurneraMedicaApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+21:15:44.216 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.TurneraMedica.TurneraMedicaApplication for test class com.example.TurneraMedica.TurneraMedicaApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.9)
+
+2026-06-17T21:15:44.554-03:00  INFO 10745 --- [TurneraMedica] [           main] c.e.T.TurneraMedicaApplicationTests      : Starting TurneraMedicaApplicationTests using Java 21.0.11 with PID 10745 (started by nahuel in /home/nahuel/Downloads/Turnera-medica-main)
+2026-06-17T21:15:44.555-03:00  INFO 10745 --- [TurneraMedica] [           main] c.e.T.TurneraMedicaApplicationTests      : No active profile set, falling back to 1 default profile: "default"
+2026-06-17T21:15:44.983-03:00  INFO 10745 --- [TurneraMedica] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-17T21:15:45.030-03:00  INFO 10745 --- [TurneraMedica] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 41 ms. Found 10 JPA repository interfaces.
+2026-06-17T21:15:45.315-03:00  INFO 10745 --- [TurneraMedica] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-17T21:15:45.359-03:00  INFO 10745 --- [TurneraMedica] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.39.Final
+2026-06-17T21:15:45.380-03:00  INFO 10745 --- [TurneraMedica] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-17T21:15:45.574-03:00  INFO 10745 --- [TurneraMedica] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-17T21:15:45.594-03:00  INFO 10745 --- [TurneraMedica] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-17T21:15:45.735-03:00  INFO 10745 --- [TurneraMedica] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:superdb user=NAHUEL
+2026-06-17T21:15:45.736-03:00  INFO 10745 --- [TurneraMedica] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-17T21:15:45.750-03:00  WARN 10745 --- [TurneraMedica] [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-17T21:15:45.764-03:00  INFO 10745 --- [TurneraMedica] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+Hibernate: 
+    create global temporary table HT_users(id bigint not null, primary key (id)) TRANSACTIONAL
+Hibernate: 
+    create global temporary table HTE_users(licence_number integer, HTE_IDENTITY bigint generated 
+by
+    default as identity, credentials_id bigint, id bigint, user_type varchar(31) not null, dni varchar(255), email varchar(255), last_name varchar(255), name varchar(255), phone varchar(255), speciality varchar(255), primary key (HTE_IDENTITY)) TRANSACTIONAL
+Hibernate: 
+    create global temporary table HTE_doctor(licence_number integer, HTE_IDENTITY bigint generated 
+by
+    default as identity, credentials_id bigint, id bigint, user_type varchar(31) not null, dni varchar(255), last_name varchar(255), name varchar(255), phone varchar(255), speciality varchar(255), primary key (HTE_IDENTITY)) TRANSACTIONAL
+Hibernate: 
+    create global temporary table HTE_patient(HTE_IDENTITY bigint generated 
+by
+    default as identity, credentials_id bigint, id bigint, user_type varchar(31) not null, dni varchar(255), email varchar(255), last_name varchar(255), name varchar(255), phone varchar(255), primary key (HTE_IDENTITY)) TRANSACTIONAL
+2026-06-17T21:15:46.271-03:00  INFO 10745 --- [TurneraMedica] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: 
+    create table appointment (
+        id bigint generated by default as identity,
+        base_price numeric(38,2),
+        date date,
+        time time(6),
+        total_price numeric(38,2),
+        doctor_id bigint,
+        patient_id bigint,
+        primary key (id)
+    )
+Hibernate: 
+    create table consulting_room (
+        id bigint generated by default as identity,
+        address varchar(255),
+        name varchar(255),
+        service_hours varchar(255),
+        primary key (id)
+    )
+Hibernate: 
+    create table consulting_room_assignment (
+        id bigint generated by default as identity,
+        end_date date,
+        start_date date,
+        consulting_room_id bigint,
+        doctor_id bigint,
+        primary key (id)
+    )
+Hibernate: 
+    create table credentials (
+        id bigint generated by default as identity,
+        password varchar(255),
+        username varchar(255),
+        user_id bigint,
+        primary key (id)
+    )
+Hibernate: 
+    create table doctor (
+        licence_number integer not null,
+        speciality varchar(255),
+        id bigint not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table doctor_health_insurance (
+        id bigint generated by default as identity,
+        end_date date,
+        start_date date,
+        doctor_id bigint,
+        health_insurance_id bigint,
+        plan_id bigint,
+        primary key (id)
+    )
+Hibernate: 
+    create table health_insurance (
+        id bigint generated by default as identity,
+        description varchar(255),
+        name varchar(255),
+        primary key (id)
+    )
+Hibernate: 
+    create table health_insurance_plan (
+        id bigint generated by default as identity,
+        coverage_percentage numeric(38,2),
+        name varchar(255),
+        health_insurance_id bigint,
+        primary key (id)
+    )
+Hibernate: 
+    create table patient (
+        email varchar(255),
+        id bigint not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table patient_health_insurance (
+        id bigint generated by default as identity,
+        end_date date,
+        start_date date,
+        health_insurance_id bigint,
+        patient_id bigint,
+        plan_id bigint,
+        primary key (id)
+    )
+Hibernate: 
+    create table users (
+        user_type varchar(31) not null,
+        id bigint generated by default as identity,
+        dni varchar(255),
+        last_name varchar(255),
+        name varchar(255),
+        phone varchar(255),
+        credentials_id bigint,
+        primary key (id)
+    )
+Hibernate: 
+    alter table if exists credentials 
+       drop constraint if exists UKry431gkw9ueu8xq0yfbys0d1d
+Hibernate: 
+    alter table if exists credentials 
+       add constraint UKry431gkw9ueu8xq0yfbys0d1d unique (user_id)
+Hibernate: 
+    alter table if exists users 
+       drop constraint if exists UK357ar767djbqqh47v97b8itdd
+Hibernate: 
+    alter table if exists users 
+       add constraint UK357ar767djbqqh47v97b8itdd unique (credentials_id)
+Hibernate: 
+    alter table if exists appointment 
+       add constraint FKoeb98n82eph1dx43v3y2bcmsl 
+       foreign key (doctor_id) 
+       references doctor
+Hibernate: 
+    alter table if exists appointment 
+       add constraint FK4apif2ewfyf14077ichee8g06 
+       foreign key (patient_id) 
+       references patient
+Hibernate: 
+    alter table if exists consulting_room_assignment 
+       add constraint FKkm9q836uhlsh3r2l27jnt5cvf 
+       foreign key (consulting_room_id) 
+       references consulting_room
+Hibernate: 
+    alter table if exists consulting_room_assignment 
+       add constraint FK1alorme4mmd6wfogco0i680xy 
+       foreign key (doctor_id) 
+       references doctor
+Hibernate: 
+    alter table if exists credentials 
+       add constraint FKcbcgksvnqvqxrrc4dwv3qys65 
+       foreign key (user_id) 
+       references users
+Hibernate: 
+    alter table if exists doctor 
+       add constraint FKfov306el30u8xq4c5xa7r31ip 
+       foreign key (id) 
+       references users
+Hibernate: 
+    alter table if exists doctor_health_insurance 
+       add constraint FK11ous9e0k259n4xp4q7evywyj 
+       foreign key (doctor_id) 
+       references doctor
+Hibernate: 
+    alter table if exists doctor_health_insurance 
+       add constraint FKilj7cgeij4h3erqv4ohp95303 
+       foreign key (health_insurance_id) 
+       references health_insurance
+Hibernate: 
+    alter table if exists doctor_health_insurance 
+       add constraint FKkmb6v3ajkw5wldfx8cxotknx 
+       foreign key (plan_id) 
+       references health_insurance_plan
+Hibernate: 
+    alter table if exists health_insurance_plan 
+       add constraint FK1rcb7ldvb8u2em45lsssdsirx 
+       foreign key (health_insurance_id) 
+       references health_insurance
+Hibernate: 
+    alter table if exists patient 
+       add constraint FKf0or75ex3abs31ottuqg8s301 
+       foreign key (id) 
+       references users
+Hibernate: 
+    alter table if exists patient_health_insurance 
+       add constraint FK2sslungx1cjwg6ifmbevunwa0 
+       foreign key (health_insurance_id) 
+       references health_insurance
+Hibernate: 
+    alter table if exists patient_health_insurance 
+       add constraint FK6hvb6y7n2e07hv0d42m4jor7v 
+       foreign key (patient_id) 
+       references patient
+Hibernate: 
+    alter table if exists patient_health_insurance 
+       add constraint FK4e4xfyqmoymjnthabs8dkm2qh 
+       foreign key (plan_id) 
+       references health_insurance_plan
+Hibernate: 
+    alter table if exists users 
+       add constraint FK732k8fvdmf8q8msul077ck3a5 
+       foreign key (credentials_id) 
+       references credentials
+2026-06-17T21:15:46.320-03:00  INFO 10745 --- [TurneraMedica] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-17T21:15:46.709-03:00  WARN 10745 --- [TurneraMedica] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-17T21:15:46.907-03:00  INFO 10745 --- [TurneraMedica] [           main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:superdb'
+2026-06-17T21:15:46.950-03:00  INFO 10745 --- [TurneraMedica] [           main] c.e.T.TurneraMedicaApplicationTests      : Started TurneraMedicaApplicationTests in 2.601 seconds (process running for 3.245)
+]]></system-out>
+    <system-err><![CDATA[Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (/home/nahuel/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.8/byte-buddy-agent-1.17.8.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+  </testcase>
+</testsuite>

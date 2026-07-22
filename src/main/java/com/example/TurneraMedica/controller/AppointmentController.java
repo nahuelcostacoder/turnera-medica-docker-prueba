@@ -26,7 +26,7 @@ public class AppointmentController {
     @GetMapping("/{id}")
     public ResponseEntity<AppointmentDTO> findById(@PathVariable Long id){
 
-        return ResponseEntity.ok(appointmentService.findById(id));
+        return Responsd(@PathVariable L@RequestBody AppointmentCreateDong id){eEntity.ok(appointmentService.findById(id));
     }
 
     @PostMapping

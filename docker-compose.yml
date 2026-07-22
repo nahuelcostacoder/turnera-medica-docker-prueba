@@ -12,7 +12,7 @@ services:
       DB_USER_NAME: root
       DB_PASSWORD: 1234
 
-    restart: always
+    restart: no
 
     depends_on:
       clinica_vet:
@@ -29,7 +29,7 @@ services:
       MYSQL_PASSWORD: 1234
       MYSQL_DATABASE: clinica_veterinaria
 
-    restart: always
+    restart: no
 
     healthcheck:
       test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
